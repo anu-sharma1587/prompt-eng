@@ -1,0 +1,130 @@
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: #f7f9fb;
+  color: #232526;
+  margin: 0;
+  min-height: 100vh;
+}
+.container {
+  max-width: 900px;
+  margin: 32px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  padding: 32px 24px 16px 24px;
+  overflow-x: hidden;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+}
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  letter-spacing: 1px;
+  color: #0072ff;
+  background: none;
+  background-clip: unset;
+  -webkit-background-clip: unset;
+  -webkit-text-fill-color: unset;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+}
+.tab {
+  background: #e3eafc;
+  color: #0072ff;
+  border: none;
+  border-radius: 8px 8px 0 0;
+  padding: 8px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  font-weight: 600;
+}
+.tab.active {
+  background: #0072ff;
+  color: #fff;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+  margin-top: 8px;
+}
+nav a {
+  color: #0072ff;
+  background: #e3eafc;
+  padding: 7px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+nav a:hover {
+  background: #0072ff;
+  color: #fff;
+}
+main {
+  min-height: 400px;
+  word-break: break-word;
+  overflow-x: auto;
+}
+  animation: fadeIn 0.5s;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+section pre, section code {
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-width: 100%;
+  overflow-x: auto;
+  box-sizing: border-box;
+}
+
+section table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+section th, section td {
+  word-break: break-word;
+  padding: 4px 8px;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+footer {
+  text-align: center;
+  margin-top: 32px;
+  color: #888;
+  font-size: 0.95rem;
+}
+footer a {
+  color: #0072ff;
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .container {
+    padding: 12px 2vw 8px 2vw;
+  }
+  header h1 {
+    font-size: 1.2rem;
+  }
+  nav {
+    gap: 6px;
+  }
+  .tab {
+    padding: 6px 10px;
+    font-size: 0.95rem;
+  }
+}
