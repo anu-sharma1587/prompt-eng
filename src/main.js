@@ -1,4 +1,3 @@
-
 // main.js
 // --- Content for both languages (all HTML as string literals, no unescaped backticks) ---
 var contentEN = "" +
