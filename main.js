@@ -510,7 +510,7 @@ const navTextEN = {
 function updateUIForLanguage(isEnglish) {
   // Update page title
   pageTitle.textContent = isEnglish
-    ? "ChatGPT for Developers — Beginner → Advanced"
+    ? "Effective ChatGPT for Developers — A Beginner → Advanced Guide"
     : "डेवलपर्स के लिए प्रभावी ChatGPT मार्गदर्शिका";
 
   // Update navigation links
@@ -528,16 +528,16 @@ function updateUIForLanguage(isEnglish) {
 tabEN.addEventListener("click", function () {
   tabEN.classList.add("active");
   tabHI.classList.remove("active");
-  contentENSection.style.display = "";
-  contentHISection.style.display = "none";
+  contentENSection.classList.remove("content-hidden");
+  contentHISection.classList.add("content-hidden");
   updateUIForLanguage(true);
 });
 
 tabHI.addEventListener("click", function () {
   tabHI.classList.add("active");
   tabEN.classList.remove("active");
-  contentHISection.style.display = "";
-  contentENSection.style.display = "none";
+  contentHISection.classList.remove("content-hidden");
+  contentENSection.classList.add("content-hidden");
   updateUIForLanguage(false);
 });
 
