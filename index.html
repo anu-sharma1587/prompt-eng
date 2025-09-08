@@ -3,65 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Effective ChatGPT Guide for Developers</title>
+  <title>डेवलपर्स के लिए प्रभावी ChatGPT मार्गदर्शिका | Effective ChatGPT Guide for Developers</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>Effective ChatGPT Guide for Developers</h1>
+      <h1>डेवलपर्स के लिए प्रभावी ChatGPT मार्गदर्शिका</h1>
       <div class="tabs">
-        <button id="tab-en" class="tab active">English</button>
-        <button id="tab-hi" class="tab">हिंदी</button>
+        <button id="tab-hi" class="tab active">हिंदी</button>
+        <button id="tab-en" class="tab">English</button>
       </div>
     </header>
     <nav>
-      <a href="#basics" class="nav-link" data-section="basics">Basics</a>
-      <a href="#steps" class="nav-link" data-section="steps">First Steps</a>
-      <a href="#persona" class="nav-link" data-section="persona">Persona</a>
-      <a href="#prompting" class="nav-link" data-section="prompting">Prompting</a>
-      <a href="#intermediate" class="nav-link" data-section="intermediate">Intermediate</a>
-      <a href="#advanced" class="nav-link" data-section="advanced">Advanced</a>
-      <a href="#debug" class="nav-link" data-section="debug">Debugging</a>
-      <a href="#templates" class="nav-link" data-section="templates">Templates</a>
-      <a href="#tips" class="nav-link" data-section="tips">Tips</a>
+      <a href="#basics" class="nav-link" data-section="basics">बुनियादी</a>
+      <a href="#steps" class="nav-link" data-section="steps">पहले कदम</a>
+      <a href="#persona" class="nav-link" data-section="persona">पर्सोना</a>
+      <a href="#prompting" class="nav-link" data-section="prompting">प्रॉम्प्टिंग</a>
+      <a href="#intermediate" class="nav-link" data-section="intermediate">मध्यवर्ती</a>
+      <a href="#advanced" class="nav-link" data-section="advanced">उन्नत</a>
+      <a href="#debug" class="nav-link" data-section="debug">डीबगिंग</a>
+      <a href="#templates" class="nav-link" data-section="templates">टेम्पलेट</a>
+      <a href="#tips" class="nav-link" data-section="tips">सुझाव</a>
     </nav>
     <main>
-      <section id="content-en">
+      <section id="content-en" style="display:none">
         <!-- English content will be injected here -->
       </section>
-      <section id="content-hi" style="display:none">
+      <section id="content-hi">
         <!-- Hindi content will be injected here -->
       </section>
     </main>
     <footer>
-      <p>© 2025 Effective ChatGPT Guide | <a href="https://github.com/anu-sharma1587/react-demo/blob/main/gpt-guide.md" target="_blank">Source</a></p>
+      <p>© 2025 प्रभावी ChatGPT मार्गदर्शिका | <a href="https://github.com/anu-sharma1587/react-demo/blob/main/gpt-guide.md" target="_blank" rel="noopener">स्रोत</a></p>
     </footer>
   </div>
-  <!-- Adding debugging info -->
-  <div id="debug" style="padding: 20px; background: #f5f5f5; margin-top: 20px;">
-    <h3>Debug Info</h3>
-    <pre id="debug-info">Waiting for script to load...</pre>
-  </div>
-  <script>
-    console.log('Page loaded, about to load script');
-    
-    // Update debug info
-    function log(message) {
-      var debugInfo = document.getElementById('debug-info');
-      if (debugInfo) {
-        debugInfo.textContent += message + '\n';
-      }
-      console.log(message);
-    }
-    
-    // Handle errors
-    window.onerror = function(message, source, lineno, colno, error) {
-      log('ERROR: ' + message + ' at line ' + lineno);
-      return false;
-    };
-  </script>
   <script src="main.js"></script>
 </body>
 </html>
